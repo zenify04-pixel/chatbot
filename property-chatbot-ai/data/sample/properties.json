@@ -1,0 +1,134 @@
+[
+  {
+    "title": "Modern Downtown Apartment",
+    "description": "Beautiful modern apartment in the heart of downtown with stunning city views. Features an open floor plan, stainless steel appliances, and in-unit laundry.",
+    "address": "123 Main St, Unit 505",
+    "city": "Seattle",
+    "state": "WA",
+    "zip_code": "98101",
+    "price": 450000,
+    "bedrooms": 2,
+    "bathrooms": 2.0,
+    "square_feet": 1200,
+    "property_type": "apartment",
+    "images": [
+      "https://example.com/images/apt1_1.jpg",
+      "https://example.com/images/apt1_2.jpg",
+      "https://example.com/images/apt1_3.jpg"
+    ],
+    "features": [
+      "City views",
+      "In-unit laundry",
+      "Stainless steel appliances",
+      "Hardwood floors",
+      "Gym access",
+      "Rooftop deck"
+    ]
+  },
+  {
+    "title": "Charming Suburban House",
+    "description": "Spacious family home in a quiet neighborhood with a large backyard, perfect for families. Recently updated kitchen and bathrooms.",
+    "address": "456 Oak Avenue",
+    "city": "Bellevue",
+    "state": "WA",
+    "zip_code": "98004",
+    "price": 750000,
+    "bedrooms": 4,
+    "bathrooms": 2.5,
+    "square_feet": 2400,
+    "property_type": "house",
+    "images": [
+      "https://example.com/images/house1_1.jpg",
+      "https://example.com/images/house1_2.jpg",
+      "https://example.com/images/house1_3.jpg",
+      "https://example.com/images/house1_4.jpg"
+    ],
+    "features": [
+      "Large backyard",
+      "Updated kitchen",
+      "Hardwood floors",
+      "2-car garage",
+      "Quiet neighborhood",
+      "Near schools"
+    ]
+  },
+  {
+    "title": "Luxury Waterfront Condo",
+    "description": "Stunning waterfront condo with panoramic water views. Premium finishes throughout including marble countertops and custom cabinetry.",
+    "address": "789 Harbor Way, Unit 1201",
+    "city": "Seattle",
+    "state": "WA",
+    "zip_code": "98199",
+    "price": 950000,
+    "bedrooms": 3,
+    "bathrooms": 3.0,
+    "square_feet": 1800,
+    "property_type": "condo",
+    "images": [
+      "https://example.com/images/condo1_1.jpg",
+      "https://example.com/images/condo1_2.jpg",
+      "https://example.com/images/condo1_3.jpg",
+      "https://example.com/images/condo1_4.jpg",
+      "https://example.com/images/condo1_5.jpg"
+    ],
+    "features": [
+      "Waterfront views",
+      "Marble countertops",
+      "Custom cabinetry",
+      "Balcony",
+      "Concierge service",
+      "Fitness center",
+      "Pool"
+    ]
+  },
+  {
+    "title": "Cozy Studio Apartment",
+    "description": "Perfect starter home or investment property. Efficient studio layout with modern finishes in a vibrant neighborhood.",
+    "address": "321 Pine Street, Unit 302",
+    "city": "Seattle",
+    "state": "WA",
+    "zip_code": "98102",
+    "price": 280000,
+    "bedrooms": 1,
+    "bathrooms": 1.0,
+    "square_feet": 550,
+    "property_type": "apartment",
+    "images": [
+      "https://example.com/images/studio1_1.jpg",
+      "https://example.com/images/studio1_2.jpg"
+    ],
+    "features": [
+      "Modern finishes",
+      "Efficient layout",
+      "Close to transit",
+      "Vibrant neighborhood",
+      "Pet-friendly"
+    ]
+  },
+  {
+    "title": "Executive Townhome",
+    "description": "Sophisticated townhome in an exclusive gated community. Features include a private patio, attached garage, and premium upgrades throughout.",
+    "address": "654 Maple Court",
+    "city": "Redmond",
+    "state": "WA",
+    "zip_code": "98052",
+    "price": 650000,
+    "bedrooms": 3,
+    "bathrooms": 2.5,
+    "square_feet": 1950,
+    "property_type": "townhouse",
+    "images": [
+      "https://example.com/images/townhome1_1.jpg",
+      "https://example.com/images/townhome1_2.jpg",
+      "https://example.com/images/townhome1_3.jpg"
+    ],
+    "features": [
+      "Gated community",
+      "Private patio",
+      "Attached garage",
+      "Premium upgrades",
+      "Community amenities",
+      "Near tech companies"
+    ]
+  }
+]
